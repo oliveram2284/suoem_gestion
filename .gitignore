@@ -19,6 +19,9 @@
 /storage/*.key
 /storage/pail
 /vendor
+/mysql_data
+/redis_data
+
 Homestead.json
 Homestead.yaml
 Thumbs.db
